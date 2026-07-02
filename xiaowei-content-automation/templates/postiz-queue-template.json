@@ -1,0 +1,24 @@
+{
+  "queue_date": "YYYY-MM-DD",
+  "generated_at": "ISO timestamp",
+  "tasks": [
+    {
+      "id": "wechat-001",
+      "platform": "wechat",
+      "title": "文章标题",
+      "source_md": "/Users/michael/AI项目/content-automation/drafts/YYYY-MM-DD/wechat-title.md",
+      "source_html": "/Users/michael/AI项目/content-automation/drafts/YYYY-MM-DD/wechat-title.html",
+      "scheduled_at": "YYYY-MM-DDT20:00:00+08:00",
+      "status": "pending",
+      "cover_image": "/Users/michael/自媒体运营/openclaw项目输出库/图片素材/xxx.jpg"
+    },
+    {
+      "id": "zhihu-001",
+      "platform": "zhihu",
+      "title": "文章标题",
+      "source_md": "/Users/michael/AI项目/content-automation/drafts/YYYY-MM-DD/zhihu-title.md",
+      "scheduled_at": "YYYY-MM-DD+1T10:00:00+08:00",
+      "status": "pending"
+    }
+  ]
+}
